@@ -1,0 +1,165 @@
+.settingsPage {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.pageHeader {
+    margin-bottom: 32px;
+}
+
+.pageHeader h1 {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.pageHeader p {
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+/* ── Section Card ── */
+.section {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    margin-bottom: 20px;
+}
+
+.sectionTitle {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.fieldGroup {
+    margin-bottom: 18px;
+}
+
+.fieldLabel {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    display: block;
+}
+
+.input {
+    width: 100%;
+    padding: 10px 14px;
+    background: var(--bg-input);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.input:focus {
+    border-color: var(--accent-teal);
+}
+
+.saveBtn {
+    padding: 10px 24px;
+    background: var(--accent-teal);
+    color: white;
+    border: none;
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.saveBtn:hover {
+    background: var(--accent-teal-dark);
+}
+
+/* ── Theme Toggle ── */
+.themeRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+}
+
+.themeInfo h4 {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.themeInfo p {
+    font-size: 13px;
+    color: var(--text-muted);
+}
+
+.toggleSwitch {
+    width: 48px;
+    height: 26px;
+    background: var(--bg-input);
+    border: 1px solid var(--border-color);
+    border-radius: 13px;
+    position: relative;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.toggleSwitch.active {
+    background: var(--accent-teal);
+    border-color: var(--accent-teal);
+}
+
+.toggleDot {
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: transform 0.3s;
+}
+
+.toggleSwitch.active .toggleDot {
+    transform: translateX(22px);
+}
+
+/* ── Danger Zone ── */
+.dangerSection {
+    border-color: rgba(239, 68, 68, 0.3);
+}
+
+.dangerTitle {
+    color: var(--accent-red);
+}
+
+.dangerText {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+    line-height: 1.6;
+}
+
+.deleteBtn {
+    padding: 10px 24px;
+    background: transparent;
+    border: 1px solid var(--accent-red);
+    color: var(--accent-red);
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.deleteBtn:hover {
+    background: var(--accent-red);
+    color: white;
+}

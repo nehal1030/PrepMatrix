@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1772874216753,
+    "name": "abcd",
+    "email": "abc@gmail.com",
+    "password": "1234"
+  },
+  {
+    "id": 1773220871606,
+    "name": "rahul",
+    "email": "rahul@gmail.com",
+    "password": "123456"
+  },
+  {
+    "id": 1773230389626,
+    "name": "Arsh",
+    "email": "arsh123@gmail.com",
+    "password": "Arsh1234"
+  },
+  {
+    "id": 1773230463012,
+    "name": "Alex Rivera",
+    "email": "alex123@gmail.com",
+    "password": "123456"
+  }
+]

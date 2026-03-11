@@ -1,0 +1,335 @@
+.dashboard {
+    max-width: 1200px;
+}
+
+.welcome h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.welcome p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+}
+
+.welcome .highlight {
+    color: var(--accent-teal);
+    font-weight: 600;
+}
+
+/* ── Stat Cards Row ── */
+.statsRow {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+.statCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 20px 24px;
+    position: relative;
+}
+
+.statLabel {
+    font-size: 13px;
+    color: var(--text-secondary);
+    margin-bottom: 8px;
+}
+
+.statValue {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--text-heading);
+    line-height: 1.1;
+}
+
+.statUnit {
+    font-size: 18px;
+    font-weight: 400;
+    color: var(--text-secondary);
+    margin-left: 4px;
+}
+
+.statSub {
+    font-size: 13px;
+    color: var(--accent-teal);
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.statIcon {
+    position: absolute;
+    top: 20px;
+    right: 24px;
+    font-size: 22px;
+    color: var(--text-muted);
+}
+
+.statTarget {
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-left: 8px;
+}
+
+.progressBarBg {
+    width: 100%;
+    height: 8px;
+    background: var(--bg-input);
+    border-radius: 4px;
+    margin-top: 12px;
+    overflow: hidden;
+}
+
+.progressBarFill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent-teal), var(--accent-blue));
+    border-radius: 4px;
+    transition: width 0.6s ease;
+}
+
+.streakDots {
+    display: flex;
+    gap: 4px;
+    margin-top: 14px;
+}
+
+.streakDot {
+    width: 18px;
+    height: 6px;
+    border-radius: 3px;
+    background: var(--border-color);
+}
+
+.streakDot.active {
+    background: var(--accent-teal);
+}
+
+/* ── Main Grid (chart + side panel) ── */
+.mainGrid {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 20px;
+    margin-bottom: 24px;
+}
+
+/* ── Chart Card ── */
+.chartCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+}
+
+.chartHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.chartTitle {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.chartDropdown {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--text-muted);
+    background: transparent;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    padding: 4px 10px;
+    cursor: pointer;
+}
+
+/* ── Side Panel ── */
+.sidePanel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.panelCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+}
+
+.panelTitle {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* ── Donut Center Label ── */
+.donutCenter {
+    text-align: center;
+}
+
+.donutValue {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--text-heading);
+}
+
+.donutLabel {
+    font-size: 11px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.legendList {
+    margin-top: 16px;
+}
+
+.legendItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 4px 0;
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.legendDot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+.legendLeft {
+    display: flex;
+    align-items: center;
+}
+
+.legendValue {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+/* ── Topic Progress ── */
+.topicItem {
+    margin-bottom: 14px;
+}
+
+.topicHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+
+.topicName {
+    color: var(--text-secondary);
+}
+
+.topicPercent {
+    color: var(--text-primary);
+    font-weight: 600;
+}
+
+.topicBar {
+    width: 100%;
+    height: 6px;
+    background: var(--bg-input);
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.topicBarFill {
+    height: 100%;
+    border-radius: 3px;
+    background: var(--accent-teal);
+    transition: width 0.6s ease;
+}
+
+/* ── Recently Solved Table ── */
+.tableCard {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+}
+
+.tableTitle {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.table th {
+    text-align: left;
+    font-size: 11px;
+    font-weight: 600;
+    color: var(--accent-teal);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.table td {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border-color);
+    vertical-align: middle;
+}
+
+.problemTitle {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.problemTags {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badgeHard {
+    background: var(--badge-hard-bg);
+    color: var(--badge-hard);
+}
+
+.badgeMedium {
+    background: var(--badge-medium-bg);
+    color: var(--badge-medium);
+}
+
+.badgeEasy {
+    background: var(--badge-easy-bg);
+    color: var(--badge-easy);
+}
+
+.timeCell {
+    font-size: 13px;
+    color: var(--text-muted);
+}
